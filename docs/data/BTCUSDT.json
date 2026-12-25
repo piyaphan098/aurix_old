@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "key": "BTC/USDT|BUY|2026-12-25T21:30:00",
+  "name": "BTCUSDT",
+  "ts": "2026-12-25T21:30:00",
+  "dir": "BUY",
+  "sweep": "SWL",
+  "score": 4,
+  "entry": 49500.0,
+  "sl": 49267.12,
+  "tp": 49974.9,
+  "rr": 2.0,
+  "status": "pending",
+  "R_gross": null,
+  "resolved": null
+ }
+]
