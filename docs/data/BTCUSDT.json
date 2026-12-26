@@ -10,8 +10,8 @@
   "sl": 49267.12,
   "tp": 49974.9,
   "rr": 2.0,
-  "status": "pending",
-  "R_gross": null,
-  "resolved": null
+  "status": "cancel",
+  "R_gross": 0.0,
+  "resolved": "2026-12-26T01:38:26Z"
  }
 ]
